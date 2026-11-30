@@ -1,0 +1,6 @@
+{
+  "name": "LL Exam Portal",
+  "description": "Production-ready LL Exam & Password Reset service portal with wallet ledger, UPI gateway integration, automatic refunds, admin console, and complete PHP 8.2+ & MySQL cPanel source package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

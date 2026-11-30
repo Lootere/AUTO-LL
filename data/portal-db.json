@@ -1,0 +1,312 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Rahul Sharma (Sample Customer)",
+      "mobile": "9876543210",
+      "email": "rahul.sharma@example.com",
+      "passwordHash": "",
+      "status": "ACTIVE",
+      "walletBalance": 350,
+      "createdAt": "2026-11-22T18:30:42.302Z",
+      "lastLoginAt": "2026-11-24T18:30:42.302Z"
+    },
+    {
+      "id": 2,
+      "fullName": "Priya Verma",
+      "mobile": "9811223344",
+      "email": "priya.verma@example.com",
+      "passwordHash": "",
+      "status": "ACTIVE",
+      "walletBalance": 220,
+      "createdAt": "2026-11-23T18:30:42.302Z",
+      "lastLoginAt": "2026-11-23T18:30:42.302Z"
+    }
+  ],
+  "walletTransactions": [
+    {
+      "id": 1796017499710,
+      "userId": 1,
+      "txnRef": "WTX174997132BC9",
+      "idempotencyKey": "auto_refund_app_LL174997062508",
+      "txnType": "AUTO_REFUND",
+      "direction": "CREDIT",
+      "amount": 100,
+      "balanceBefore": 250,
+      "balanceAfter": 350,
+      "status": "COMPLETED",
+      "referenceType": "APPLICATION",
+      "referenceId": "LL174997062508",
+      "description": "Automatic Refund for failed order LL174997062508",
+      "createdAt": "2026-11-30T05:44:59.713Z"
+    },
+    {
+      "id": 1796017499706,
+      "userId": 1,
+      "txnRef": "WTX17499706ACB3",
+      "idempotencyKey": "svc_debit_LL174997062508",
+      "txnType": "SERVICE_DEBIT",
+      "direction": "DEBIT",
+      "amount": 100,
+      "balanceBefore": 350,
+      "balanceAfter": 250,
+      "status": "COMPLETED",
+      "referenceType": "APPLICATION",
+      "referenceId": "LL174997062508",
+      "description": "LL Exam Apply (9999999999)",
+      "createdAt": "2026-11-30T05:44:59.706Z"
+    },
+    {
+      "id": 1796017490283,
+      "userId": 1,
+      "txnRef": "WTX174902835680",
+      "idempotencyKey": "svc_debit_LL174902833842",
+      "txnType": "SERVICE_DEBIT",
+      "direction": "DEBIT",
+      "amount": 100,
+      "balanceBefore": 450,
+      "balanceAfter": 350,
+      "status": "COMPLETED",
+      "referenceType": "APPLICATION",
+      "referenceId": "LL174902833842",
+      "description": "LL Exam Apply (5185912026)",
+      "createdAt": "2026-11-30T05:44:50.283Z"
+    },
+    {
+      "id": 1,
+      "userId": 1,
+      "txnRef": "WTX2026112201",
+      "idempotencyKey": "seed-deposit-1",
+      "txnType": "DEPOSIT",
+      "direction": "CREDIT",
+      "amount": 450,
+      "balanceBefore": 0,
+      "balanceAfter": 450,
+      "status": "COMPLETED",
+      "referenceType": "PAYMENT_ORDER",
+      "referenceId": "PAY20261122001",
+      "description": "UPI Wallet Deposit (PAY20261122001)",
+      "createdAt": "2026-11-22T18:30:42.302Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": 2,
+      "userId": 1,
+      "internalOrderId": "LL174997062508",
+      "providerOrderId": null,
+      "serviceType": "LL_EXAM",
+      "providerOperation": "exam",
+      "applicationNumber": "9999999999",
+      "customerPriceSnapshot": 100,
+      "providerRateSnapshot": 80,
+      "status": "FAILED",
+      "providerRawStatus": "HTTP_401",
+      "failureReason": "Invalid API key or rejected test order",
+      "refundStatus": "REFUNDED",
+      "refundTxnId": "WTX174997132BC9",
+      "providerRefundReconciled": "PENDING_CHECK",
+      "screenshotAvailable": false,
+      "sensitivePurgedAt": null,
+      "lastSyncedAt": "2026-11-30T05:44:59.713Z",
+      "completedAt": "2026-11-30T05:44:59.713Z",
+      "createdAt": "2026-11-30T05:44:59.706Z",
+      "resultPayloadRedacted": "{\"success\":false,\"message\":\"Invalid API key or rejected test order\"}"
+    },
+    {
+      "id": 1,
+      "userId": 1,
+      "internalOrderId": "LL174902833842",
+      "providerOrderId": "ORD_MOCK_771",
+      "serviceType": "LL_EXAM",
+      "providerOperation": "exam",
+      "applicationNumber": "5185912026",
+      "customerPriceSnapshot": 100,
+      "providerRateSnapshot": 80,
+      "status": "PENDING",
+      "providerRawStatus": "PENDING",
+      "failureReason": null,
+      "refundStatus": "NONE",
+      "refundTxnId": null,
+      "providerRefundReconciled": "N/A",
+      "screenshotAvailable": false,
+      "sensitivePurgedAt": null,
+      "lastSyncedAt": "2026-11-30T05:45:01.869Z",
+      "completedAt": null,
+      "createdAt": "2026-11-30T05:44:50.283Z",
+      "resultPayloadRedacted": "{\"success\":true,\"order_id\":\"ORD_MOCK_771\",\"status\":\"PENDING\"}",
+      "resultSummary": "PENDING",
+      "resultFields": {
+        "success": "true",
+        "order_id": "ORD_MOCK_771",
+        "status": "PENDING"
+      }
+    }
+  ],
+  "paymentOrders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "merchantOrderId": "PAY20261122001",
+      "gatewayOrderId": "ESEVA-8840192",
+      "amount": 450,
+      "paymentUrl": null,
+      "status": "COMPLETED",
+      "gatewayTxnStatus": "COMPLETED",
+      "gatewayReference": "UTR432910084512",
+      "walletCredited": true,
+      "createdAt": "2026-11-22T18:30:42.302Z",
+      "verifiedAt": "2026-11-22T18:30:42.302Z"
+    }
+  ],
+  "complaints": [],
+  "notifications": [
+    {
+      "id": 1796017499714,
+      "userId": 1,
+      "type": "REFUND_COMPLETED",
+      "title": "Automatic Refund Completed",
+      "message": "INR 100.00 refunded to wallet for failed application 9999999999.",
+      "referenceId": "LL174997062508",
+      "isRead": false,
+      "createdAt": "2026-11-30T05:44:59.714Z"
+    },
+    {
+      "id": 1796017490323,
+      "userId": 1,
+      "type": "APP_SUBMITTED",
+      "title": "Application Submitted",
+      "message": "Order LL174902833842 for 5185912026 submitted (Provider ID: ORD_MOCK_771).",
+      "referenceId": "LL174902833842",
+      "isRead": false,
+      "createdAt": "2026-11-30T05:44:50.320Z"
+    },
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "WALLET_CREDITED",
+      "title": "Wallet Deposit Credited",
+      "message": "INR 450.00 credited to your wallet. Configure LL API key in Admin Settings to submit live CSC1.TOP applications.",
+      "referenceId": "PAY20261122001",
+      "isRead": false,
+      "createdAt": "2026-11-22T18:30:42.302Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1796017499715,
+      "actorType": "SYSTEM",
+      "actorId": null,
+      "action": "AUTO_REFUND_ISSUED",
+      "targetType": "APPLICATION",
+      "targetId": "LL174997062508",
+      "reason": "Invalid API key or rejected test order",
+      "createdAt": "2026-11-30T05:44:59.714Z"
+    }
+  ],
+  "apiLogs": [
+    {
+      "id": 1796017502453,
+      "createdAt": "2026-11-30T05:45:01.869Z",
+      "provider": "CSC_LL_API",
+      "endpoint": "http://127.0.0.1:4567/ll_status.php?api_key=[REDACTED]&order_id=ORD_MOCK_771",
+      "method": "GET",
+      "referenceId": "LL174902833842",
+      "providerOrderId": "ORD_MOCK_771",
+      "httpStatus": 200,
+      "outcome": "OK",
+      "responseRedacted": "{\"success\":true,\"order_id\":\"ORD_MOCK_771\",\"status\":\"PENDING\"}",
+      "errorMessage": null,
+      "durationMs": 4
+    },
+    {
+      "id": 1796017500088,
+      "createdAt": "2026-11-30T05:44:59.713Z",
+      "provider": "CSC_LL_API",
+      "endpoint": "http://127.0.0.1:4567/ll_submit.php",
+      "method": "POST",
+      "referenceId": "LL174997062508",
+      "providerOrderId": null,
+      "httpStatus": 401,
+      "outcome": "HTTP_ERROR",
+      "responseRedacted": "{\"success\":false,\"message\":\"Invalid API key or rejected test order\"}",
+      "errorMessage": "Submit returned HTTP 401: Invalid API key or rejected test order",
+      "durationMs": 6
+    },
+    {
+      "id": 1796017493842,
+      "createdAt": "2026-11-30T05:44:53.101Z",
+      "provider": "CSC_LL_API",
+      "endpoint": "http://127.0.0.1:4567/ll_status.php?api_key=[REDACTED]&order_id=ORD_MOCK_771",
+      "method": "GET",
+      "referenceId": "LL174902833842",
+      "providerOrderId": "ORD_MOCK_771",
+      "httpStatus": 200,
+      "outcome": "OK",
+      "responseRedacted": "{\"success\":true,\"order_id\":\"ORD_MOCK_771\",\"status\":\"PENDING\"}",
+      "errorMessage": null,
+      "durationMs": 33
+    },
+    {
+      "id": 1796017491182,
+      "createdAt": "2026-11-30T05:44:50.320Z",
+      "provider": "CSC_LL_API",
+      "endpoint": "http://127.0.0.1:4567/ll_submit.php",
+      "method": "POST",
+      "referenceId": "LL174902833842",
+      "providerOrderId": "ORD_MOCK_771",
+      "httpStatus": 200,
+      "outcome": "OK",
+      "responseRedacted": "{\"success\":true,\"order_id\":\"ORD_MOCK_771\",\"status\":\"PENDING\"}",
+      "errorMessage": null,
+      "durationMs": 36
+    }
+  ],
+  "settings": {
+    "siteName": "LL Exam Portal",
+    "llExamPrice": 100,
+    "llExamProviderRate": 80,
+    "llExamEnabled": true,
+    "passwordResetPrice": 10,
+    "passwordResetProviderRate": 5,
+    "passwordResetEnabled": true,
+    "passwordResetVerifiedWithProvider": true,
+    "whatsappSupportUrl": "https://wa.me/9454956489",
+    "whatsappSupportNumber": "9454956489",
+    "whatsappGroupUrl": "https://chat.whatsapp.com/DnxukM62o1l3hGD4sCSvxL",
+    "printPortalUrl": "https://shivaprint.xyz",
+    "maxPhotoSizeKb": 512,
+    "sensitiveRetentionHours": 24,
+    "llApiBaseUrl": "http://127.0.0.1:4567",
+    "upiGatewayBaseUrl": "https://upi.esevaprint.us.cc/api",
+    "llApiKeyConfigured": false,
+    "upiTokenConfigured": false
+  },
+  "adminCredential": {
+    "username": "admin",
+    "passwordHash": null
+  },
+  "apiSecrets": {
+    "llApiKey": "",
+    "upiUserToken": ""
+  },
+  "sensitiveStore": {
+    "LL174902833842": {
+      "dobEncrypted": "qN/tJpkf14/PHcPRmSno3VvSCcfCRi+NABgCY+iwYDu6UQaBffY=",
+      "portalPasswordEncrypted": "OiJizzMvtQqgrywNBd9KrxaIXOtsWR4XZZAKTNsaHo6E+0JYSh3Xig==",
+      "expiresAt": "2026-12-01T05:44:50.284Z"
+    },
+    "LL174997062508": {
+      "dobEncrypted": "u2sSobsGSppjKgi6FZ2RyaelP8618nDeykPEOlw018xkhOy37HM=",
+      "portalPasswordEncrypted": "59HzmH0aG39tG5+CrvZPJAZWFvtYiWQTX2TqP91+QGPObU7dqncXyQ==",
+      "expiresAt": "2026-12-01T05:44:59.707Z"
+    }
+  },
+  "loginAttempts": {
+    "cust_8874699918": {
+      "count": 1,
+      "lockedUntil": 0
+    }
+  },
+  "resetTokens": {}
+}
